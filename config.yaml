@@ -1,0 +1,21 @@
+servers:
+  production:
+    host: prod-server.internal.devops.com
+    user: deploy_bot
+    password: "Sh3ll_D3pl0y!2026_zXw9"
+    port: 22
+
+  staging:
+    host: staging.internal.devops.com
+    user: deploy_bot
+    password: "St@g1ng_D3pl0y!2026"
+    port: 22
+
+database:
+  host: prod-mysql.internal.devops.com
+  user: deploy_bot
+  password: "Sh3ll_D3pl0y!2026_zXw9"
+
+alerts:
+  email: devops@infrastructure-team.com
+  pager: oncall@infrastructure-team.com
